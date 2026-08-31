@@ -15,7 +15,7 @@ export const Equation = ({ numberOfDecimals, labels, formula, resultIsPercentage
 
 	const z = x !== undefined && y !== undefined ? formula(x, y) : undefined
 
-	const numInput = (value: number | undefined, set: (n?: number) => void, key: React.Key) => (
+	const numInput = (value: number | undefined, set: (n?: number) => void, key: string) => (
 		<input
 			type='number'
 			key={key}
@@ -27,8 +27,14 @@ export const Equation = ({ numberOfDecimals, labels, formula, resultIsPercentage
 	return (
 		<div className='equation neu'>
 			<div className='question'>
-				{labels.map((part, i) =>
-					part === 'x' ? numInput(x, setX, i) : part === 'y' ? numInput(y, setY, i) : <span key={i}>{part}</span>,
+				{labels.map((part) =>
+					part === 'x' ? (
+						numInput(x, setX, part)
+					) : part === 'y' ? (
+						numInput(y, setY, part)
+					) : (
+						<span key={part}>{part}</span>
+					),
 				)}
 			</div>
 			<div className='answer'>
