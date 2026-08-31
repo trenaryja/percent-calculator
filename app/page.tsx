@@ -1,7 +1,8 @@
 'use client'
 
-import { Equation, ThemePicker } from '@/components'
+import { Equation } from '@/components'
 import { equations } from '@/utils'
+import { ThemePicker } from '@trenaryja/ui'
 import { useState } from 'react'
 
 export default function HomePage() {
@@ -29,7 +30,7 @@ export default function HomePage() {
 						+
 					</button>
 				</div>
-				<ThemePicker />
+				<ThemePicker variant='popover' position='top center' />
 			</div>
 		</main>
 	)

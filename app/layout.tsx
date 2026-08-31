@@ -1,5 +1,5 @@
+import { ThemeProvider } from '@trenaryja/ui'
 import type { Metadata } from 'next'
-import { ThemeProvider } from 'next-themes'
 import type React from 'react'
 import { FaCalculator, FaPercent } from 'react-icons/fa6'
 import './globals.css'
